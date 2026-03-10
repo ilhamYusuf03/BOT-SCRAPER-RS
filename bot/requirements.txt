@@ -1,0 +1,21 @@
+# Core dependencies
+undetected-chromedriver==3.5.5
+selenium==4.16.0
+
+# Audio processing for CAPTCHA
+pydub==0.25.1
+SpeechRecognition==3.10.1
+
+# HTTP requests
+aiohttp==3.9.1
+
+# Optional: Colored logging
+colorlog==6.8.0
+
+# Python standard libs (usually pre-installed)
+# - asyncio
+# - threading
+# - csv
+# - dataclasses
+# - functools
+# - typing
